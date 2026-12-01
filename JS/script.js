@@ -651,6 +651,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const projectModal = document.getElementById('project-modal');
     const closeProjectModal = document.querySelector('.close-project-modal');
 
+    const projectGalleries = {
+        shifty: [
+            { src: 'IMG/shifty_saas_project.png', caption: 'Panel de Control WhatsApp Bot & Simulador' },
+            { src: 'IMG/shifty_servicios.jpg', caption: 'Catálogo de Servicios y Aranceles' },
+            { src: 'IMG/shifty_configuracion.jpg', caption: 'Identidad Visual, Temas Dinámicos y Horarios' },
+            { src: 'IMG/shifty_nuevo_turno.jpg', caption: 'Registro Rápido de Turnos' },
+            { src: 'IMG/shifty_registrar_paciente.jpg', caption: 'Alta y Fichero de Pacientes' },
+            { src: 'IMG/shifty_equipo.jpg', caption: 'Gestión de Equipo y Especialistas' }
+        ]
+    };
+
     window.openProjectModal = function(projectId) {
         const lang = localStorage.getItem('language') || 'es';
         const project = translations[lang].projects[projectId];
@@ -680,22 +691,68 @@ document.addEventListener('DOMContentLoaded', () => {
             featuresList.appendChild(li);
         });
 
-        // Media (Clonar el video/imagen del portfolio box correspondiente)
+        // Media (Galería interactiva si tiene múltiples capturas, o clonado de video/imagen)
         const mediaContainer = document.getElementById('modal-media-container');
-        const originalBox = document.querySelector(`.Portfolio-box[data-project="${projectId}"]`);
-        if (originalBox) {
-            const media = originalBox.querySelector('video, img').cloneNode(true);
-            if (media.tagName === 'VIDEO') {
-                media.controls = true; // Activar controles en el modal si es video
-                media.autoplay = false;
-            } else {
-                media.removeAttribute('controls');
-                media.removeAttribute('autoplay');
-                media.removeAttribute('loop');
-                media.removeAttribute('muted');
+        const gallery = projectGalleries[projectId];
+
+        if (gallery && gallery.length > 0) {
+            let currentIdx = 0;
+            mediaContainer.innerHTML = `
+                <div class="modal-gallery">
+                    <div class="gallery-main-wrapper">
+                        <button type="button" class="gallery-nav-btn prev" aria-label="Anterior"><i class='bx bx-chevron-left'></i></button>
+                        <img class="gallery-main-img" src="${gallery[0].src}" alt="${gallery[0].caption}">
+                        <button type="button" class="gallery-nav-btn next" aria-label="Siguiente"><i class='bx bx-chevron-right'></i></button>
+                        <div class="gallery-caption">
+                            <span class="gallery-caption-text">${gallery[0].caption}</span>
+                            <span class="gallery-counter">1 / ${gallery.length}</span>
+                        </div>
+                    </div>
+                    <div class="gallery-thumbs">
+                        ${gallery.map((item, idx) => `
+                            <button type="button" class="gallery-thumb ${idx === 0 ? 'active' : ''}" data-index="${idx}" title="${item.caption}">
+                                <img src="${item.src}" alt="${item.caption}" loading="lazy">
+                            </button>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+
+            const mainImg = mediaContainer.querySelector('.gallery-main-img');
+            const captionText = mediaContainer.querySelector('.gallery-caption-text');
+            const counterText = mediaContainer.querySelector('.gallery-counter');
+            const thumbs = mediaContainer.querySelectorAll('.gallery-thumb');
+
+            const updateGallery = (idx) => {
+                currentIdx = (idx + gallery.length) % gallery.length;
+                mainImg.src = gallery[currentIdx].src;
+                mainImg.alt = gallery[currentIdx].caption;
+                captionText.textContent = gallery[currentIdx].caption;
+                counterText.textContent = `${currentIdx + 1} / ${gallery.length}`;
+                thumbs.forEach((t, i) => t.classList.toggle('active', i === currentIdx));
+            };
+
+            mediaContainer.querySelector('.gallery-nav-btn.prev').onclick = () => updateGallery(currentIdx - 1);
+            mediaContainer.querySelector('.gallery-nav-btn.next').onclick = () => updateGallery(currentIdx + 1);
+            thumbs.forEach(btn => {
+                btn.onclick = () => updateGallery(Number(btn.dataset.index));
+            });
+        } else {
+            const originalBox = document.querySelector(`.Portfolio-box[data-project="${projectId}"]`);
+            if (originalBox) {
+                const media = originalBox.querySelector('video, img').cloneNode(true);
+                if (media.tagName === 'VIDEO') {
+                    media.controls = true; // Activar controles en el modal si es video
+                    media.autoplay = false;
+                } else {
+                    media.removeAttribute('controls');
+                    media.removeAttribute('autoplay');
+                    media.removeAttribute('loop');
+                    media.removeAttribute('muted');
+                }
+                mediaContainer.innerHTML = '';
+                mediaContainer.appendChild(media);
             }
-            mediaContainer.innerHTML = '';
-            mediaContainer.appendChild(media);
         }
 
         projectModal.classList.add('show');
