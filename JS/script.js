@@ -54,13 +54,6 @@ const translations = {
                 tech: ["Java", "Spring Boot", "MySQL", "JWT", "Thymeleaf"],
                 features: ["Gestión de usuarios con roles", "Carrito de compras dinámico", "Panel administrativo completo", "Seguridad con JWT"]
             },
-            dental: { 
-                title: "Gestión Odontológica", 
-                desc: "Sistema integral para clínicas dentales.",
-                fullDesc: "Aplicación moderna para la gestión de turnos, historias clínicas y odontogramas interactivos desarrollada con una arquitectura desacoplada.",
-                tech: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
-                features: ["Odontograma dinámico en React", "Gestión de historias clínicas", "Agenda de turnos inteligente", "Seguridad y roles de usuario"]
-            },
             web: { 
                 title: "Desarrollo Web", 
                 desc: "Creación de un portfolio personal y servicios.",
@@ -162,13 +155,6 @@ const translations = {
                 fullDesc: "Robust system for food delivery sales with real-time inventory and order management.",
                 tech: ["Java", "Spring Boot", "MySQL", "JWT", "Thymeleaf"],
                 features: ["Role-based user management", "Dynamic shopping cart", "Full admin panel", "JWT Security"]
-            },
-            dental: { 
-                title: "Dental Management", 
-                desc: "Comprehensive system for dental clinics.",
-                fullDesc: "Modern application for managing appointments, medical records, and interactive odontograms developed with a decoupled architecture.",
-                tech: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
-                features: ["Dynamic React odontogram", "Medical history management", "Smart appointment scheduling", "Security and user roles"]
             },
             web: { 
                 title: "Web Development", 
@@ -272,13 +258,6 @@ const translations = {
                 tech: ["Java", "Spring Boot", "MySQL", "JWT", "Thymeleaf"],
                 features: ["Rollenbasierte Benutzerverwaltung", "Dynamischer Warenkorb", "Komplettes Admin-Panel", "Sicherheit mit JWT"]
             },
-            dental: { 
-                title: "Zahnarztpraxis-Management", 
-                desc: "Umfassendes System für Zahnkliniken.",
-                fullDesc: "Moderne Anwendung zur Verwaltung von Terminen, digitalen Krankenakten und interaktiven Odontogrammen mit einer entkoppelten Architektur.",
-                tech: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
-                features: ["Dynamisches Odontogramm in React", "Verwaltung von Krankenakten", "Intelligente Terminplanung", "Sicherheits- und Benutzerrollen"]
-            },
             web: { 
                 title: "Webentwicklung", 
                 desc: "Erstellung eines persönlichen Portfolios und Dienstleistungen.",
@@ -380,13 +359,6 @@ const translations = {
                 fullDesc: "Système robuste pour la vente de repas avec gestion des stocks et commandes en temps réel.",
                 tech: ["Java", "Spring Boot", "MySQL", "JWT", "Thymeleaf"],
                 features: ["Gestion des utilisateurs par rôles", "Panier d'achat dynamique", "Panneau d'administration complet", "Sécurité avec JWT"]
-            },
-            dental: { 
-                title: "Gestion Dentaire", 
-                desc: "Système complet pour cliniques dentaires.",
-                fullDesc: "Application moderne pour la gestion des rendez-vous, des dossiers médicaux et des odontogrammes interactifs développée avec une architecture découplée.",
-                tech: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
-                features: ["Odontogramme dynamique en React", "Gestion des dossiers médicaux", "Planification intelligente des rendez-vous", "Sécurité et rôles des utilisateurs"]
             },
             web: { 
                 title: "Développement Web", 
