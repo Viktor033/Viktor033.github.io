@@ -68,12 +68,12 @@ const translations = {
                 tech: ["HTML5", "CSS3", "JavaScript", "ScrollReveal", "Particles.js"],
                 features: ["Diseño responsivo", "Animaciones avanzadas", "Optimización SEO", "Soporte multi-idioma"]
             },
-            design: { 
-                title: "Diseño Gráfico", 
-                desc: "Creación de folleto publicitario de turismo.",
-                fullDesc: "Diseño visual impactante para marcas y servicios regionales.",
-                tech: ["Photoshop", "Illustrator", "Canva"],
-                features: ["Composición visual", "Teoría del color", "Diseño para impresión", "Identidad de marca"]
+            odontosys: { 
+                title: "OdontoSys SaaS - Gestión Odontológica", 
+                desc: "Plataforma SaaS integral para clínicas dentales con odontograma interactivo, asistente IA, historias clínicas en PDF y control de inventario.",
+                fullDesc: "Sistema SaaS de última generación para clínicas odontológicas desarrollado con Next.js 16, React 19, TypeScript y Supabase. Centraliza el dashboard con alertas médicas activas, odontograma interactivo (adulto y pediátrico) por cara dental, historia clínica imprimible en PDF (nomenclatura FDI), presupuestos con saldo en cuotas, asistente IA, gestión de staff/inventario y plantillas de WhatsApp.",
+                tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Supabase", "React-Konva", "Recharts", "i18next"],
+                features: ["Odontograma interactivo adulto y pediátrico con estados por cara y globales", "Dashboard con métricas de facturación, alertas urgentes y agenda sincronizada", "Ficha integral del paciente con Asistente IA e impresión oficial en PDF (FDI)", "Centro de administración de Staff, Inventario de Insumos y Plantillas de WhatsApp"]
             },
             desktop: { 
                 title: "Aplicaciones de Escritorio", 
@@ -177,12 +177,12 @@ const translations = {
                 tech: ["HTML5", "CSS3", "JavaScript", "ScrollReveal", "Particles.js"],
                 features: ["Responsive design", "Advanced animations", "SEO Optimization", "Multi-language support"]
             },
-            design: { 
-                title: "Graphic Design", 
-                desc: "Regional tourism advertising brochure.",
-                fullDesc: "Impactful visual design for regional brands and services.",
-                tech: ["Photoshop", "Illustrator", "Canva"],
-                features: ["Visual composition", "Color theory", "Print design", "Brand identity"]
+            odontosys: { 
+                title: "OdontoSys SaaS - Dental Clinic Platform", 
+                desc: "All-in-one dental SaaS platform with interactive odontogram, AI assistant, printable PDF clinical records, and inventory control.",
+                fullDesc: "Next-generation SaaS platform for dental clinics built with Next.js 16, React 19, TypeScript, and Supabase. Features a real-time clinical dashboard with medical alerts, interactive adult/pediatric odontogram by tooth surface, official PDF clinical record export (FDI notation), installment billing, AI clinical assistant, staff/inventory management, and WhatsApp templates.",
+                tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Supabase", "React-Konva", "Recharts", "i18next"],
+                features: ["Interactive adult & pediatric odontogram with surface and global states", "Real-time dashboard with revenue KPIs, urgent pain alerts, and synced schedule", "Comprehensive patient profile with AI Assistant and official PDF export (FDI)", "Admin center for Medical Staff, Supply Inventory, and WhatsApp Templates"]
             },
             desktop: { 
                 title: "Desktop Applications", 
@@ -286,12 +286,12 @@ const translations = {
                 tech: ["HTML5", "CSS3", "JavaScript", "ScrollReveal", "Particles.js"],
                 features: ["Responsive Design", "Fortgeschrittene Animationen", "SEO-Optimierung", "Mehrsprachige Unterstützung"]
             },
-            design: { 
-                title: "Grafikdesign", 
-                desc: "Werbebroschüre für ein regionales Tourismusunternehmen.",
-                fullDesc: "Beeindruckendes visuelles Design für regionale Marken und Dienstleistungen.",
-                tech: ["Photoshop", "Illustrator", "Canva"],
-                features: ["Visuelle Komposition", "Farblehre", "Print-Design", "Markenidentität"]
+            odontosys: { 
+                title: "OdontoSys SaaS - Zahnklinik-Plattform", 
+                desc: "Umfassende Dental-SaaS-Plattform mit interaktivem Odontogramm, KI-Assistent, druckbaren PDF-Krankenakten und Bestandsverwaltung.",
+                fullDesc: "Moderne SaaS-Plattform für Zahnkliniken auf Basis von Next.js 16, React 19, TypeScript und Supabase. Bietet ein Echtzeit-Dashboard mit medizinischen Warnmeldungen, ein interaktives Erwachsenen-/Kinder-Odontogramm, offiziellen PDF-Export (FDI-Schema), Ratenzahlungen, KI-Assistenten, Personal-/Lagerverwaltung und WhatsApp-Vorlagen.",
+                tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Supabase", "React-Konva", "Recharts", "i18next"],
+                features: ["Interaktives Erwachsenen- & Kinder-Odontogramm mit Flächenstatus", "Echtzeit-Dashboard mit Umsatz-KPIs, Notfallwarnungen und synchronisierter Agenda", "Umfassende Patientenakte mit KI-Assistent und offiziellem PDF-Export (FDI)", "Verwaltungszentrum für Personal, Verbrauchsmaterial und WhatsApp-Vorlagen"]
             },
             desktop: { 
                 title: "Desktop-Anwendungen", 
@@ -395,12 +395,12 @@ const translations = {
                 tech: ["HTML5", "CSS3", "JavaScript", "ScrollReveal", "Particles.js"],
                 features: ["Design adaptatif", "Animations avancées", "Optimisation SEO", "Support multilingue"]
             },
-            design: { 
-                title: "Design Graphique", 
-                desc: "Brochure publicitaire touristique régionale.",
-                fullDesc: "Conception visuelle percutante pour les marques et services régionaux.",
-                tech: ["Photoshop", "Illustrator", "Canva"],
-                features: ["Composition visuelle", "Théorie des couleurs", "Design pour impression", "Identité de marque"]
+            odontosys: { 
+                title: "OdontoSys SaaS - Plateforme Dentaire", 
+                desc: "Plateforme SaaS complète pour cliniques dentaires avec odontogramme interactif, assistant IA, dossiers PDF imprimables et gestion de stock.",
+                fullDesc: "Plateforme SaaS nouvelle génération pour cliniques dentaires développée avec Next.js 16, React 19, TypeScript et Supabase. Comprend un tableau de bord en temps réel avec alertes médicales, odontogramme interactif adulte/pédiatrique, export officiel PDF (notation FDI), paiements échelonnés, assistant IA, gestion d'équipe/inventaire et modèles WhatsApp.",
+                tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Supabase", "React-Konva", "Recharts", "i18next"],
+                features: ["Odontogramme interactif adulte et pédiatrique par face dentaire", "Tableau de bord avec KPIs financiers, alertes d'urgence et agenda synchronisé", "Dossier patient complet avec Assistant IA et exportation officielle PDF (FDI)", "Centre d'administration du personnel, stock de fournitures et modèles WhatsApp"]
             },
             desktop: { 
                 title: "Applications de Bureau", 
@@ -659,6 +659,16 @@ document.addEventListener('DOMContentLoaded', () => {
             { src: 'IMG/shifty_nuevo_turno.jpg', caption: 'Registro Rápido de Turnos' },
             { src: 'IMG/shifty_registrar_paciente.jpg', caption: 'Alta y Fichero de Pacientes' },
             { src: 'IMG/shifty_equipo.jpg', caption: 'Gestión de Equipo y Especialistas' }
+        ],
+        odontosys: [
+            { src: 'IMG/odontosys_project.jpg', caption: 'Dashboard Clínico, Agenda Sincronizada y Alertas' },
+            { src: 'IMG/odontosys_odontograma.jpg', caption: 'Módulo de Odontograma Interactivo (Adulto / Pediátrico)' },
+            { src: 'IMG/odontosys_paciente.jpg', caption: 'Ficha Integral del Paciente, Alertas y Asistente IA' },
+            { src: 'IMG/odontosys_historiales.jpg', caption: 'Registro Global de Historiales Clínicos' },
+            { src: 'IMG/odontosys_pdf.jpg', caption: 'Exportación e Impresión Oficial en PDF (FDI)' },
+            { src: 'IMG/odontosys_directorio.jpg', caption: 'Directorio de Pacientes y Obras Sociales' },
+            { src: 'IMG/odontosys_staff.png', caption: 'Centro de Administración: Staff e Inventario' },
+            { src: 'IMG/odontosys_config.jpg', caption: 'Configuración, Identidad Visual y Plantillas WhatsApp' }
         ]
     };
 
