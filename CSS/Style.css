@@ -754,63 +754,26 @@ span {
 
 /* Estilos del texto dentro de la capa */
 .Portfolio-layer h4 {
-  font-size: 2rem;
+  font-size: 1.75rem;
+  font-weight: 600;
   color: #fff;
-  margin-bottom: 1rem;
+  margin-bottom: 0.6rem;
+  line-height: 1.25;
 }
 
 .Portfolio-layer p {
-  color: #fff;
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
-
-/* Icono del enlace */
-.Portfolio-layer a {
-  display: inline-block;
-  background: #fff;
-  padding: 0.5rem;
-  border-radius: 50%;
-  color: var(--main-color);
-  transition: background 0.3s, color 0.3s;
-}
-
-.Portfolio-layer a:hover {
-  background: var(--main-color);
-  color: #fff;
-}
-
-
-.Portfolio-box:hover .Portfolio-layer {
-  transform: translateY(0);
-}
-
-.Portfolio-layer h4 {
-  font-size: 1.5rem;
-}
-
-.Portfolio-layer p {
-  font-size: 1.6rem;
-  margin: 0.3rem 0 1rem;
-}
-
-.Portfolio-layer a {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  width: 5rem;
-  height: 5rem;
-  background: var(--text-color);
-  border-radius: 50%;
-}
-
-.Portfolio-layer a i {
-  font-size: 2rem;
-  color: var(--second-bg-color);
+  color: rgba(248, 248, 242, 0.85);
+  font-size: 1.25rem;
+  line-height: 1.45;
+  margin: 0 0 1.4rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .Portfolio-box {
-  height: 250px; /* Puedes ajustar esto según tus imágenes */
+  height: 400px;
 }
 
 .Portfolio-box img,
@@ -822,24 +785,20 @@ span {
   display: block;
 }
 
-/* Efecto Split: Al hacer hover, video ocupa la mitad superior */
+/* Efecto Split: Al hacer hover, el media ocupa la parte superior */
 .Portfolio-box:hover img,
 .Portfolio-box:hover video {
-  height: 50%;
+  height: 44%;
 }
 
 .Portfolio-box:hover .Portfolio-layer {
   transform: translateY(0);
-  height: 50%; /* Ocupa la mitad inferior */
-  top: 50%; /* Empieza desde la mitad */
-  background: var(--bg-color); /* Fondo sólido para legibilidad */
+  height: 56%;
+  top: 44%;
+  padding: 1.8rem 2.2rem;
+  background: rgba(24, 26, 36, 0.96); /* Fondo oscuro de alto contraste */
+  backdrop-filter: blur(12px);
   border-top: 2px solid var(--main-color);
-}
-
-.Portfolio-layer p {
-  font-size: 1.4rem;
-  line-height: 1.5;
-  /* Eliminado max-height para mostrar todo el texto */
 }
 
 .Contacto h2 {
@@ -1268,54 +1227,95 @@ span {
     }
 }
 
-/* --- Project Buttons --- */
+/* --- Project Buttons (Modernos, rectangulares redondeados y alta legibilidad) --- */
 .Portfolio-box:hover .Portfolio-layer {
   transform: translateY(0);
 }
 
 .project-links {
-    margin-top: 0.5rem; /* Reduced margin */
+    margin-top: 0.4rem;
     display: flex;
-    gap: 0.8rem;
+    gap: 0.9rem;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
+    width: 100%;
 }
 
+.Portfolio-layer .btn-sm,
 .btn-sm {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    padding: 0.3rem 0.8rem; /* Compact padding */
-    background: transparent;
-    border: 1px solid var(--text-color);
-    border-radius: 0.4rem;
-    color: var(--text-color);
-    font-size: 1rem; /* Smaller font */
-    font-family: 'Fira Code', monospace;
-    font-weight: 500;
-    transition: 0.3s;
+    justify-content: center;
+    gap: 0.55rem;
+    width: auto;
+    height: auto;
+    padding: 0.72rem 1.35rem;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 0.85rem;
+    color: #f8f8f2;
+    font-size: 1.25rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.02rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
     text-decoration: none;
+    transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
+.Portfolio-layer .btn-sm i,
 .btn-sm i {
-    font-size: 1.2rem; /* Smaller icon */
+    font-size: 1.55rem;
+    color: inherit;
+    line-height: 1;
 }
 
+.Portfolio-layer .btn-sm:hover,
 .btn-sm:hover {
-    background: var(--main-color);
+    background: rgba(255, 255, 255, 0.18);
     border-color: var(--main-color);
-    color: var(--bg-color);
-    box-shadow: 0 0 5px var(--main-color);
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(0, 210, 255, 0.25);
     transform: translateY(-2px);
 }
 
+/* Botón Principal: Ver Sitio / Live Demo */
+.Portfolio-layer .btn-sm.demo,
 .btn-sm.demo {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: var(--main-color);
+    background: linear-gradient(135deg, #00d2ff 0%, #0095c8 100%);
+    border-color: transparent;
+    color: #0b101d;
+    box-shadow: 0 4px 14px rgba(0, 210, 255, 0.3);
 }
 
+.Portfolio-layer .btn-sm.demo:hover,
 .btn-sm.demo:hover {
-    background: var(--main-color);
+    background: linear-gradient(135deg, #33ddff 0%, #00b8e6 100%);
+    border-color: transparent;
+    color: #070b14;
+    box-shadow: 0 6px 20px rgba(0, 210, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+/* Botón de Detalles / Modal */
+.Portfolio-layer .btn-sm.info-btn,
+.btn-sm.info-btn {
+    background: rgba(0, 210, 255, 0.12);
+    border-color: rgba(0, 210, 255, 0.45);
+    color: #00d2ff;
+}
+
+.Portfolio-layer .btn-sm.info-btn:hover,
+.btn-sm.info-btn:hover {
+    background: rgba(0, 210, 255, 0.25);
+    border-color: #00d2ff;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.35);
 }
 /* Estilos personalizados para el modal de proyectos */
 .project-modal-container {
